@@ -24,9 +24,7 @@
 
 | Live Events | App Menu & Features |
 |:---:|:---:|
-| ![Live Events](screenshots/1.<img width="738" height="1600" alt="IMG-20261226-WA0000" src="https://github.com/user-attachments/assets/edb12207-6191-4657-8af0-0638bd826eb9" />
-<img width="738" height="1600" alt="IMG-20261226-WA0001" src="https://github.com/user-attachments/assets/ae490811-3b59-45c6-84c7-0b7c50ce2414" />
-jpg) | ![Menu](screenshots/2.jpg) |
+| <img width="738" height="1600" alt="Live Events" src="https://github.com/user-attachments/assets/ae490811-3b59-45c6-84c7-0b7c50ce2414" /> | <img width="738" height="1600" alt="Menu" src="https://github.com/user-attachments/assets/edb12207-6191-4657-8af0-0638bd826eb9" /> |
 
 ---
 
